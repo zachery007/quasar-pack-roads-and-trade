@@ -46,5 +46,12 @@ the picture rules. Quasar sums it up too, under **Packs…** → **How to make a
 
 ## License
 
-[CC BY 4.0](LICENSE.md): use and adapt it freely, commercially too, with credit to
-"Roads & Trade art pack by Quasar".
+The pack is licensed under the
+[Creative Commons Attribution 4.0 International License (CC BY 4.0)](LICENSE). That covers every
+picture in `icons/`, `symbols/` and `preview/`, and `quasar-pack.json`.
+
+You may share and adapt it for any purpose, including commercially, as long as you:
+
+- give credit ("Roads & Trade art pack by Quasar");
+- link to the license;
+- say whether you made changes.
