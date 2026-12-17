@@ -1,0 +1,152 @@
+{
+  "format": 1,
+  "id": "roads-and-trade",
+  "name": "Roads & Trade",
+  "version": "1.0.0",
+  "author": "Quasar",
+  "license": "CC-BY-4.0",
+  "description": "Places along the road for travel and trade (a coaching inn, market hall, mills, a toll house, waystone, caravan camp and signpost), and the Old road atlas map style: aged paper, red roads, and farmland as a patchwork of hedged fields and orchards. Drawn to match the inked atlas.",
+  "icons": [
+    {
+      "id": "inn",
+      "name": "Coaching inn"
+    },
+    {
+      "id": "market",
+      "name": "Market hall"
+    },
+    {
+      "id": "windmill",
+      "name": "Windmill"
+    },
+    {
+      "id": "watermill",
+      "name": "Watermill"
+    },
+    {
+      "id": "toll-house",
+      "name": "Toll house"
+    },
+    {
+      "id": "waystone",
+      "name": "Waystone"
+    },
+    {
+      "id": "caravan-camp",
+      "name": "Caravan camp"
+    },
+    {
+      "id": "signpost",
+      "name": "Signpost"
+    }
+  ],
+  "style": {
+    "name": "Old road atlas",
+    "base": "inked",
+    "paper": [
+      232,
+      219,
+      188
+    ],
+    "coast": [
+      84,
+      60,
+      40
+    ],
+    "terrain": {
+      "grassland": {
+        "colour": [
+          200,
+          201,
+          152
+        ]
+      },
+      "farmland": {
+        "colour": [
+          222,
+          205,
+          150
+        ],
+        "symbols": [
+          "fields-a",
+          "fields-b",
+          "fields-c",
+          "fields-a",
+          "fields-b",
+          "fields-c",
+          "orchard-a",
+          "orchard-b"
+        ],
+        "spacing": 1.05,
+        "size": 0.9
+      },
+      "forest": {
+        "colour": [
+          166,
+          176,
+          124
+        ]
+      },
+      "hills": {
+        "colour": [
+          212,
+          197,
+          154
+        ]
+      },
+      "mountains": {
+        "colour": [
+          202,
+          186,
+          152
+        ]
+      },
+      "shallows": {
+        "colour": [
+          184,
+          204,
+          186
+        ]
+      },
+      "sea": {
+        "colour": [
+          150,
+          178,
+          170
+        ]
+      },
+      "ocean": {
+        "colour": [
+          112,
+          146,
+          146
+        ]
+      }
+    },
+    "roads": [
+      170,
+      58,
+      40
+    ],
+    "rivers": [
+      72,
+      112,
+      140
+    ],
+    "borders": [
+      118,
+      62,
+      92
+    ],
+    "labels": [
+      60,
+      40,
+      26
+    ],
+    "waterLabels": [
+      50,
+      82,
+      100
+    ]
+  }
+}
